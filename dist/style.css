@@ -1,36 +1,38 @@
 /* ═════════════════════════════════════════════════════════
-   NOIRTECH — BARBADOS EDITION
-   Theme: Caribbean Ocean Blues + Golden Sands
-   Palette: Deep ocean navy / Caribbean blue / Sandy gold / Warm white
+   NOIRTECH — RED EDITION
+   Theme: Noir Red & Black
+   Palette: Deep black / Crimson / Scarlet / Smoke / Bone white
    ═════════════════════════════════════════════════════════ */
 
 :root {
-  /* Core Barbados palette */
-  --ocean-deep:    #001A3A;   /* deep midnight ocean */
-  --ocean-mid:      #002D72;   /* rich Caribbean blue */
-  --ocean-bright:   #0097C7;   /* bright tropical sea */
-  --ocean-sky:      #9ED5F0;    /* sky blue */
-  --ocean-faint:    rgba(0, 151, 199, 0.12);
-  --gold-deep:      #B8860B;   /* old gold */
-  --gold:           #D4A017;   /* warm gold */
-  --gold-light:     #F5B800;   /* bright island gold */
-  --gold-pale:      #FFD475;   /* pale sand gold */
-  --sand:           #FFF8EC;   /* warm cream sand */
-  --sand-mid:       #FFF0D6;   /* deeper sand */
-  --sand-deep:      #F5E6CC;   /* sandy beige */
-  --text:           #1A1A2E;   /* dark ink */
-  --text-muted:     #5A6080;   /* muted ink */
+  /* Core Red & Black palette */
+  --red-crimson:    #6B0000;   /* deep crimson blood */
+  --red-rich:       #8B0000;   /* dark red */
+  --red-bright:     #C41E3A;   /* cardinal scarlet */
+  --red-hot:        #DC143C;   /* crimson accent */
+  --red-glow:       rgba(220, 20, 60, 0.15);
+  --black-deep:     #050505;   /* near black */
+  --black-rich:     #0A0A0A;   /* rich black */
+  --black-mid:      #111111;   /* charcoal */
+  --black-soft:     #1A1A1A;   /* soft black */
+  --smoke:          #2A2A2A;   /* smoke gray */
+  --ash:            #3A3A3A;   /* ash gray */
+  --bone:           #F0EDE8;   /* bone white */
+  --bone-warm:      #E8E4DC;   /* warm bone */
+  --cream:          #F5F2EC;   /* off-white cream */
+  --text:           #1A1A1A;   /* dark text */
+  --text-muted:     #6A6A6A;   /* muted text */
   --white:          #FFFFFF;
-  --border:         rgba(0, 26, 58, 0.1);
-  --border-gold:    rgba(212, 160, 23, 0.25);
+  --border:         rgba(220, 20, 60, 0.15);
+  --border-dark:    rgba(255, 255, 255, 0.08);
 
   /* Semantic */
-  --bg-primary:     var(--sand);
-  --bg-dark:        var(--ocean-deep);
-  --bg-dark-mid:    var(--ocean-mid);
-  --accent:         var(--ocean-bright);
-  --accent-warm:    var(--gold);
-  --text-light:     rgba(255, 248, 236, 0.75);
+  --bg-primary:     var(--bone);
+  --bg-dark:        var(--black-rich);
+  --bg-dark-mid:    var(--black-mid);
+  --accent:         var(--red-bright);
+  --accent-warm:    var(--red-crimson);
+  --text-light:     rgba(240, 237, 232, 0.75);
   --text-dark:      var(--text);
 
   --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
@@ -67,7 +69,7 @@ h2 {
   font-weight: 400;
   line-height: 1.1;
   letter-spacing: -0.01em;
-  color: var(--ocean-deep);
+  color: var(--black-rich);
   margin-bottom: 1.5rem;
 }
 
@@ -76,7 +78,7 @@ h3 {
   font-size: clamp(1.3rem, 2vw, 1.6rem);
   font-weight: 500;
   line-height: 1.2;
-  color: var(--ocean-deep);
+  color: var(--black-rich);
   margin-bottom: 0.6rem;
 }
 
@@ -117,23 +119,23 @@ p {
   transition: all 0.35s var(--ease);
 }
 
-.btn--gold {
-  background: var(--ocean-bright);
+.btn--accent {
+  background: var(--red-bright);
   color: var(--white);
 }
 
-.btn--gold:hover {
-  background: var(--gold);
+.btn--accent:hover {
+  background: var(--red-hot);
   transform: translateY(-2px);
-  box-shadow: 0 14px 36px rgba(0, 151, 199, 0.35);
+  box-shadow: 0 14px 36px rgba(220, 20, 60, 0.4);
 }
 
 .btn--outline {
   display: inline-block;
   margin-top: 2.5rem;
   background: transparent;
-  color: rgba(255, 248, 236, 0.8);
-  border: 1px solid rgba(158, 213, 240, 0.3);
+  color: rgba(240, 237, 232, 0.8);
+  border: 1px solid rgba(220, 20, 60, 0.3);
   padding: 14px 36px;
   font-size: 0.72rem;
   font-family: var(--font-body);
@@ -147,8 +149,8 @@ p {
 
 .btn--outline:hover {
   color: var(--white);
-  border-color: rgba(158, 213, 240, 0.6);
-  background: rgba(158, 213, 240, 0.08);
+  border-color: rgba(220, 20, 60, 0.7);
+  background: rgba(220, 20, 60, 0.08);
 }
 
 /* ── SCROLL REVEAL ── */
@@ -322,10 +324,10 @@ p {
 
 
 /* ═══════════════════════════════════════════
-   SERVICES — sandy background
+   SERVICES — bone background
    ═══════════════════════════════════════════ */
 #services {
-  background: var(--sand);
+  background: var(--bone);
   padding: 140px 0 120px;
 }
 
@@ -400,10 +402,10 @@ p {
 
 
 /* ═══════════════════════════════════════════
-   ABOUT — deep ocean section
+   ABOUT — deep black section
    ═══════════════════════════════════════════ */
 #about {
-  background: var(--ocean-deep);
+  background: var(--black-rich);
   padding: 140px 0;
   position: relative;
   overflow: hidden;
@@ -496,7 +498,7 @@ p {
    SOCIAL PROOF — ocean dark + gold ticker
    ═══════════════════════════════════════════ */
 #proof {
-  background: #000D1F;
+  background: var(--black-deep);
   overflow: hidden;
   padding-top: 72px;
 }
@@ -527,11 +529,11 @@ p {
 }
 .ticker-wrap::before {
   left: 0;
-  background: linear-gradient(to right, #000D1F 10%, transparent);
+  background: linear-gradient(to right, var(--black-deep) 10%, transparent);
 }
 .ticker-wrap::after {
   right: 0;
-  background: linear-gradient(to left, #000D1F 10%, transparent);
+  background: linear-gradient(to left, var(--black-deep) 10%, transparent);
 }
 
 .ticker-inner {
@@ -609,10 +611,10 @@ p {
 
 
 /* ═══════════════════════════════════════════
-   CONTACT — sand background
+   CONTACT — bone background
    ═══════════════════════════════════════════ */
 #contact {
-  background: var(--sand);
+  background: var(--bone);
   padding: 140px 0;
 }
 
@@ -688,7 +690,7 @@ p {
    FOOTER — ocean navy
    ═══════════════════════════════════════════ */
 footer {
-  background: var(--ocean-deep);
+  background: var(--black-deep);
   padding: 60px 0;
   border-top: 1px solid rgba(158, 213, 240, 0.06);
 }
